@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+.cache/
+.tmp/
+
+# Dataset
+data/raw/
+
+# Generated training artifacts
+results/baseline_best.keras
+results/augmented_best.keras
+results/initial_weights.weights.h5

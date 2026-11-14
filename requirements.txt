@@ -1,0 +1,7 @@
+tensorflow[and-cuda]==2.21.0
+numpy
+Pillow
+matplotlib
+jupyter
+ipykernel
+requests
