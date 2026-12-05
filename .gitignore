@@ -17,3 +17,5 @@ data/raw/
 results/baseline_best.keras
 results/augmented_best.keras
 results/initial_weights.weights.h5
+results/baseline_v2_best.keras
+results/bn_v2_best.keras
